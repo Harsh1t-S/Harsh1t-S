@@ -24,6 +24,16 @@ I'm a student developer based in India who likes building **real, end-to-end sof
 
 ---
 
+## Experience & Achievements
+
+- **SDE Intern, Trusting Brains IT Services** · Sep 2026 to Dec 2026 (completed)<br/>
+  Built React, Node.js and MySQL web apps, with Razorpay payments and admin panels.
+- **7th of 179 shortlisted teams** · Homingo Hackathon Edition 01
+- **Certificate of Merit** for being shortlisted at Homingo Hackathon Edition 01 · [Verify](https://hackathon.homingo.co.in/verify/HKS-26-NR43GE)
+- **All India Rank 14** · HPE CodeWars 2024
+
+---
+
 ## Tech Stack
 
 <div align="center">
@@ -52,6 +62,23 @@ I'm a student developer based in India who likes building **real, end-to-end sof
 <tr>
 <td width="50%" valign="top">
 
+### 🛡️ [Aegis](https://github.com/Harsh1t-S/aegis)
+
+<a href="https://agent-aegis.vercel.app">
+  <img src="./assets/project-screenshots/aegis.png" width="100%" alt="Aegis live dashboard" />
+</a>
+
+**CI for AI agents.** Generates test suites from an agent's system prompt and tool schema, runs them in a sandbox, catches reliability and safety regressions, and turns failures into actionable reports.
+
+**7th of 179 shortlisted teams** at Homingo Hackathon Edition 01 (6,000+ participants). Team of two with Pulkit Pal.
+
+`Python` `FastAPI` `React` `AI Agents` `PostgreSQL` `Docker`
+
+[Repository](https://github.com/Harsh1t-S/aegis) · [Live Demo](https://agent-aegis.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
 ### 💻 [Brackets](https://github.com/Harsh1t-S/Brackets)
 
 <a href="https://bracketx.vercel.app">
@@ -63,21 +90,6 @@ A full-stack **coding-practice platform** with curated problems, an in-browser w
 `React` `TypeScript` `Express` `Prisma` `PostgreSQL` `Tailwind`
 
 [Repository](https://github.com/Harsh1t-S/Brackets) · [Live Demo](https://bracketx.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ [Aegis](https://github.com/Harsh1t-S/agent-aegis)
-
-<a href="https://agent-aegis.vercel.app">
-  <img src="./assets/project-screenshots/aegis.png" width="100%" alt="Aegis live dashboard" />
-</a>
-
-**CI for AI agents.** Generates test suites from an agent's system prompt and tool schema, runs them in a sandbox, catches reliability and safety regressions, and turns failures into actionable reports.
-
-`Python` `FastAPI` `React` `AI Agents` `PostgreSQL` `Docker`
-
-[Repository](https://github.com/Harsh1t-S/agent-aegis) · [Live Demo](https://agent-aegis.vercel.app)
 
 </td>
 </tr>
@@ -145,7 +157,7 @@ Experiments with graph-based multi-agent workflows, orchestration and tool-using
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/harshit-kumar-sharma-02b28037a/">
+  <a href="https://www.linkedin.com/in/harsh1ts">
     <img src="https://img.shields.io/badge/LinkedIn-%E2%86%97-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=084B8A" alt="LinkedIn" />
   </a>
   <a href="https://harsh1t.vercel.app/">
